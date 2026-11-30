@@ -373,7 +373,8 @@
                     exceptInput.classList.add("is-invalid");
                 } else {
                     exceptInput.classList.remove("is-invalid");
-                    items.push(val);
+                    let exceptChatIds = val.split(' ')
+                    exceptChatIds.forEach(item => items.push(item))
                     render();
                     exceptInput.value = '';
                     list.scrollIntoView({behavior: 'smooth', block: 'end'})
